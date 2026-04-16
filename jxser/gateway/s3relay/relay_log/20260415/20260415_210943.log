@@ -1,0 +1,123 @@
+[2026/04/15 21:09:43] Delete event data: ShareKey(EVENT_cailuhongbao), Param1(-1), Param2(-1), Timeout(2020-3-30)
+[2026/04/15 21:09:43] Delete event data: ShareKey(EVENT_MIDAUT_2010), Param1(-1), Param2(-1), Timeout(2020-10-19)
+[2026/04/15 21:09:43] Delete event data: ShareKey(EVENT_dayanqunxia), Param1(-1), Param2(-1), Timeout(2020-3-20)
+[2026/04/15 21:09:43] Delete event data: ShareKey(FUNC_RANK_EQUIPVALUE), Param1(-1), Param2(-1), Timeout(2020-6-4)
+[2026/04/15 21:09:43] Delete event data: ShareKey(EVENT_April_zhushuai), Param1(-1), Param2(-1), Timeout(2020-6-4)
+[2026/04/15 21:09:43] Loading All Scripts....................
+[2026/04/15 21:09:43] Load Rank FUNC_RANK_EQUIPVALUE
+[2026/04/15 21:09:43] Load Stable Rank count 0
+[2026/04/15 21:09:43] Load Dynamic Rank count 0
+[2026/04/15 21:09:43] Load Rank FUNC_RANK_EQUIPVALUE end
+[2026/04/15 21:09:43] 
+All Scripts Have Been Loaded! Count = 80
+[2026/04/15 21:09:43] root client[:0] create
+[2026/04/15 21:09:45] start autotimer for Ping: 
+[2026/04/15 21:09:45] gateway client create: 127.0.0.1
+[2026/04/15 21:09:45] TRIP_MODE: None
+[2026/04/15 21:09:45] Loading World Setting...
+[2026/04/15 21:09:45] Reset map pho ban thanh cong
+[2026/04/15 21:09:45] Load LeagueData: LeagueType: 4, Leagues: 7, Roles: 7
+[2026/04/15 21:09:45] Load LeagueData: LeagueType: 500, Leagues: 4, Roles: 4
+[2026/04/15 21:09:45] Load LeagueData: LeagueType: 502, Leagues: 19, Roles: 19
+[2026/04/15 21:09:45] =====> THONG BAO TIN TUC TU DONG
+[2026/04/15 21:09:45] =====> BAT DAU KHOI DONG CAC TINH NANG CUA GAME VO LAM TRUYEN KY <=====
+[2026/04/15 21:09:45] =====> Boss Tieu Hoang Kim Xuat Hien Vao Luc :  12:30
+[2026/04/15 21:09:45] =====> SO LUONG BOSS HOANG KIM XUAT HIEN :  0
+[2026/04/15 21:09:45] =====> BOSS DOC CO THIEN PHONG XUAT HIEN :  19:45
+[2026/04/15 21:09:45] =====> BOSS Hoang Kim murongquan XUAT HIEN:  20:20
+[2026/04/15 21:09:45] =====> BOSS Hoang Kim zhangxuan XUAT HIEN:  20:10
+[2026/04/15 21:09:45] =====> BOSS Hoang Kim jinshiliang XUAT HIEN:  20:15
+[2026/04/15 21:09:45] =====> Boss Hoang Kim Xuat Hien Vao Luc :  08:00
+[2026/04/15 21:09:45] =====> Boss Dai Hoang Kim Xuat Hien Vao Luc :  19:30
+[2026/04/15 21:09:45] =====> Boss Hoang Kim Xuat Hien Vao Luc :  22:00
+[2026/04/15 21:09:45] =================Phong Lang Do==================
+[2026/04/15 21:09:45] =====> [phonglangdo] Phong Lang Do 14h
+[2026/04/15 21:09:45] =====> [phonglangdo] Phong Lang Do 16h
+[2026/04/15 21:09:45] =====> [phonglangdo] Phong Lang Do 18h
+[2026/04/15 21:09:45] =====> [phonglangdo] Phong Lang Do 20h
+[2026/04/15 21:09:45] =====> [SEVENCITY] Bat Dau Ghi Danh That Thanh Dai Chien
+[2026/04/15 21:09:45] =====> [SEVENCITY] Ket Thuc Ghi Danh That Thanh Dai Chien
+[2026/04/15 21:09:45] =====> [SEVENCITY] Chuan Bi That Thanh Dai Chien
+[2026/04/15 21:09:45] =====> [SEVENCITY] Bat Dau That Thanh Dai Chien
+[2026/04/15 21:09:45] =====> [SEVENCITY] Ket Thuc That Thanh Dai Chien
+[2026/04/15 21:09:45] =====> [TongKim] Chien Truong Tong Kim 20:50 BAT DAU
+[2026/04/15 21:09:45] ****************KHOI DONG NHIEM VU TONG KIM CHIEN QUOC ****************
+[2026/04/15 21:09:45] =====> BATTLE[GuoZhan] 20:50 startup...
+[2026/04/15 21:09:46] =====> [TongKim] Chien Truong Tong Kim 10:50 BAT DAU
+[2026/04/15 21:09:46] =====> [TongKim] Chien Truong Tong Kim 12:50 BAT DAU
+[2026/04/15 21:09:46] =====> [TongKim] Chien Truong Tong Kim 14:50 BAT DAU
+[2026/04/15 21:09:46] =====> [TongKim] Chien Truong Tong Kim 16:50 BAT DAU
+[2026/04/15 21:09:46] =====> [TongKim] Chien Truong Tong Kim 18:50 BAT DAU
+[2026/04/15 21:09:46] =====> [TongKim] Chien Truong Tong Kim 20:50 BAT DAU
+[2026/04/15 21:09:46] =====> [TongKim] Chien Truong Tong Kim 22:50 BAT DAU
+[2026/04/15 21:09:46] =====> HOAT DONG QUA HUY HOANG BAT DAU LUC 12 PM
+[2026/04/15 21:09:46] =====> HOAT DONG QUA HUY HOANG BAT DAU LUC 20 PM
+[2026/04/15 21:09:46] =====> HOAT DONG HOA DANG KHOI DONG : 2109
+[2026/04/15 21:09:46] =====> League Match Start: Phase=1  SeasonID=159 <=====
+[2026/04/15 21:09:46] =====> BANG XEP HANG <THACH THUC THOI GIAN> MOI NGAY=======
+[2026/04/15 21:09:46] =====> VUOT AI KHIEU CHIEN THOI GIAN BAT DAU 22:0...
+[2026/04/15 21:09:46] =====> PHONG HOA LIEN THANH BAT DAU 13:0...
+[2026/04/15 21:09:46] =====> PHONG HOA LIEN THANH DA KET THUC 15:30...
+[2026/04/15 21:09:46] =====> PHONG HOA LIEN THANH BAT DAU 22:15...
+[2026/04/15 21:09:46] =====> PHONG HOA LIEN THANH DA KET THUC 23:30...
+[2026/04/15 21:09:46] 
+[2026/04/15 21:09:46] S3Relay -- S3Relay- Khoi dong hoan tat! 
+[2026/04/15 21:09:46] 
+*
+***** S3Relay Start (@ 168114480/00/43200 00:-2124824:135861597.136280271) >>>>>
+*
+
+
+[2026/04/15 21:09:46] SockThread start success
+[2026/04/15 21:09:46] Game Module Is Started. -->Hoat dong mua xuan 2006
+[2026/04/15 21:09:46] Game Module Is Started. -->OpenShop
+[2026/04/15 21:09:46] Game Module Is Started. -->Thiep Chuc Mung Nam Moi
+[2026/04/15 21:09:46] Game Module Is Started. -->Do Pho Hoang Kim
+[2026/04/15 21:09:46] Game Module Is Started. -->Phuc Duyen - Phao Bong
+[2026/04/15 21:09:46] Game Module Is Started. -->Truyen Cong
+[2026/04/15 21:09:46] Game Module Is Started. -->Le vat tinh nhan
+[2026/04/15 21:09:46] Game Module Is Started. -->YANDIBAOZANG
+[2026/04/15 21:09:46] Game Module Is Started. -->YANDIBAOZANG_TALK
+[2026/04/15 21:09:46] Game Module Is Started. -->SWITH_DAIYITOUSHI
+[2026/04/15 21:09:46] Game Module Is Started. -->chunjie2009_dangboss
+[2026/04/15 21:09:46] Boss Hoang Kim 511 o thong tin tren khong co xuat hien, Npc ID 22, Cap bac Npc 511,
+[2026/04/15 21:09:46] Boss Hoang Kim 513 o thong tin tren khong co xuat hien, Npc ID 94, Cap bac Npc 513,
+[2026/04/15 21:09:46] Boss Hoang Kim 523 o thong tin tren khong co xuat hien, Npc ID 180, Cap bac Npc 523,
+[2026/04/15 21:09:46] ===> Bang Xep Hang Khoi Dong Hoan Tat<===
+[2026/04/15 21:09:46] --------------HOAT DONG DOAN OLYMPIC Wed Apr 15 21:09:46 2026-----------------
+[2026/04/15 21:10:13] ChatConnection create: 127.0.0.1
+[2026/04/15 21:10:13] TongConnection create: 127.0.0.1
+[2026/04/15 21:10:13] HostConnection create: 127.0.0.1
+[2026/04/15 21:10:42] Boss Ho祅g Kim 511, 发现 GameSvr 16777343 khoi dong lien tiep Relay, xuat hien boss Hoang Kim o khu vuc 22, ID Npc511,  Cap bac Npc90.
+[2026/04/15 21:10:42] Boss Ho祅g Kim 513, 发现 GameSvr 16777343 khoi dong lien tiep Relay, xuat hien boss Hoang Kim o khu vuc 94, ID Npc513,  Cap bac Npc90.
+[2026/04/15 21:10:42] Boss Ho祅g Kim 523, 发现 GameSvr 16777343 khoi dong lien tiep Relay, xuat hien boss Hoang Kim o khu vuc 180, ID Npc523,  Cap bac Npc90.
+[2026/04/15 21:10:42] TongDataSendFinish: 127.0.0.1
+[2026/04/15 21:10:42] =====> League Match GSReady(16777343): Phase=1  MatchID=0  SeasonID=159 <=====
+[2026/04/15 21:10:42] GameServerLogin: 127.0.0.1
+[2026/04/15 21:10:44] Assign Dynamic map(948,70031) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:1
+[2026/04/15 21:10:44] GS:0 Total Static map:609
+[2026/04/15 21:10:44] Assign Dynamic map(948,70032) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:2
+[2026/04/15 21:10:44] GS:0 Total Static map:609
+[2026/04/15 21:10:44] Assign Dynamic map(948,70033) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:3
+[2026/04/15 21:10:44] GS:0 Total Static map:609
+[2026/04/15 21:10:44] Assign Dynamic map(948,70034) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:4
+[2026/04/15 21:10:44] GS:0 Total Static map:609
+[2026/04/15 21:10:44] Assign Dynamic map(948,70035) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:5
+[2026/04/15 21:10:44] GS:0 Total Static map:609
+[2026/04/15 21:10:44] Assign Dynamic map(958,70036) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:6
+[2026/04/15 21:10:44] GS:0 Total Static map:609
+[2026/04/15 21:10:44] Assign Dynamic map(958,70037) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:7
+[2026/04/15 21:10:44] GS:0 Total Static map:609
+[2026/04/15 21:10:44] Assign Dynamic map(958,70038) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:8
+[2026/04/15 21:10:44] GS:0 Total Static map:609
+[2026/04/15 21:10:44] Assign Dynamic map(958,70039) for GS:0
+[2026/04/15 21:10:44] GS:0 Total Dynamic map:9
+[2026/04/15 21:10:44] GS:0 Total Sta

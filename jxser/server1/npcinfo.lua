@@ -1,0 +1,8 @@
+"Name: ¹«Æ½×Ó ID: 309 Script: \script\missions\bw\bwmanager.lua DropFile:  Life: 100 NguHanh: 0 Kind: 3"
+"Name: ÔÓ»õµêÀÏ°å ID: 384 Script: \script\ÖĞÔ­ÄÏÇø\ÏåÑô\ÏåÑô\npc\ÏåÑô_ÔÓ»õµêÀÏ°å¶Ô»°.lua DropFile:  Life: 100 NguHanh: 0 Kind: 3"
+"Name: ´¬·ò±û ID: 242 Script: \script\Î÷±±ÄÏÇø\·ïÏè\Ö°ÄÜnpc\Î÷±±ÄÏÇø-·ïÏè¸®-ÂëÍ·´¬·ò¶Ô»°.lua DropFile:  Life: 100 NguHanh: 0 Kind: 3"
+"Name: ÉñÃØÉÌÈË ID: 209 Script: \script\½­ÄÏÇø\ÁÙ°²\ÁÙ°²\npc\Ö°ÄÜ_ÉñÃØÉÌÈË.lua DropFile:  Life: 100 NguHanh: 0 Kind: 3"
+"Name: NhiÕp Thİ TrÇn ID: 769 Script: \script\task\tollgate\killer\nieshichen.lua DropFile:  Life: 100 NguHanh: 0 Kind: 3"
+"Name: ThÇn bİ  thiÕt t­îng ID: 387 Script: \script\½­ÄÏÇø\ÁÙ°²\ÁÙ°²\npc\Ö°ÄÜ_ÉñÃØÌú½³.lua DropFile:  Life: 100 NguHanh: 0 Kind: 3"
+"Name: ÉñÃØÉÌÈË ID: 209 Script: \script\½­ÄÏÇø\ÁÙ°²\ÁÙ°²\npc\Ö°ÄÜ_ÉñÃØÉÌÈË.lua DropFile:  Life: 100 NguHanh: 0 Kind: 3"
+"Name:  Hoµnh Ba Tiªn Tö  ID: 87 Script: \script\misc\spreader\spreader.lua DropFile: \settings\item\npcdroprate.ini Life: 100 NguHanh: 3 Kind: 3"
